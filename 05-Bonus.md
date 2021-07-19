@@ -1,0 +1,8 @@
+- README resources
+- README badges
+- issue & PR templates/forms
+- CoC resources
+- CONTRIBUTING resources
+- Changelog
+- GitHub Markdown Guide
+- HackMD
