@@ -1,0 +1,1 @@
+CI/CD with GitHub actions: https://medium.com/@delucmat/how-to-publish-bookdown-projects-with-github-actions-on-github-pages-6e6aecc7331e
