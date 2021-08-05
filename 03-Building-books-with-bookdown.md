@@ -8,25 +8,33 @@ The Handbook is an example of how you can produce a 'book' from a series of R Ma
 
 You can install the package from CRAN as follows:
 
-`install.packages("bookdown")` 
+`install.packages("bookdown")`
 
 ## Usage
 
-1. For the Handbook, the first step was to create a skeleton project using the following command:
+Thanks to our CI/CD workflow (outlined in the next Wiki page), you don't necessarily have to build the book locally on RStudio. You can do it for your own convenience of course, for example, if you want to preview your edits as you go. The following section outlines the initial setup, so current and future maintainers know how the book was tailored to our needs.  
+
+## Initial Setup
+
+1. First of all, you want to load the package using the following command:
+
+`library(bookdown)`
+
+2. For the Handbook, the first step was to create a skeleton project using the following command:
 
 `bookdown:::bookdown_skeleton(getwd())`
 
-2. The above command does not generate a R Project (.Rproj) file. This was created manually by going to _File_ -> _New Project..._ -> _Existing Directory_ -> `dataprivacyhandbook.Rproj`
+3. The above command does not generate a R Project (.Rproj) file. This was created manually by going to _File_ -> _New Project..._ -> _Existing Directory_ -> `dataprivacyhandbook.Rproj`
 
-3. R Markdown (.Rmd) files were added per chapter. 
+4. R Markdown (.Rmd) files were added per chapter. 
 
-4. Specifications in the `_bookdown.yml` page were edited as follows:
+5. Specifications in the `_bookdown.yml` page were edited as follows:
 
 - `book_filename:` was specified as `"dataprivacyhandbook"`
 - `output_dir:` was added and set to `"docs"` (instead of the default `"_book"` directory)
 - `chapter_name:` was set to `""` 
 
-5. Specifications in the `_output.yml` page were edited as follows:
+6. Specifications in the `_output.yml` page were edited as follows:
 
 - `number_sections:` was added and set to `true`
 - `split_by:` was added and set to `section`
@@ -34,6 +42,7 @@ You can install the package from CRAN as follows:
 - `before:` was set to `<li><a href="./">Data Privacy Handbook</a></li>`      
 - `after:` was set to `<li><a href="https://github.com/UtrechtUniversity/dataprivacyhandbook" target="blank">Visit the GitHub repository</a></li>`
 
-6. The book was then rendered using the following command:
+7. The book was then rendered using the following command:
 
 `bookdown::render_book("index.Rmd", "bookdown::gitbook")`
+
