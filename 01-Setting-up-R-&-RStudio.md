@@ -2,7 +2,6 @@ The Data Privacy Handbook was initially built using R & RStudio. To set up the R
 
 - Install **R**, the programming language.
 - Install **RStudio**, the Graphical User Interface (GUI) that can work more easily with the R language.
-- Make sure you can edit and save **R Markdown (.Rmd)** files.
 
 ## Installation
 
