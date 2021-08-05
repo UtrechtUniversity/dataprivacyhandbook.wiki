@@ -38,7 +38,7 @@ You can install the package from CRAN as follows:
 
 6. Specifications in the `_output.yml` page were edited as follows:
 
-- `number_sections:` was added and set to `true`
+- `number_sections:` was added and set to `false`
 - `split_by:` was added and set to `section`
 - `collapse:` was added under `toc` and set to `section`
 - `before:` was set to `<li><a href="./">Data Privacy Handbook</a></li>`      
