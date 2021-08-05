@@ -1,6 +1,6 @@
-CI = Continuous Integration. This is the practice of automating the integration of (code) changes from multiple contributors into a single (software) project.
+**CI = Continuous Integration.** This is the practice of automating the integration of (code) changes from multiple contributors into a single (software) project.
 
-CD = Continuous Deployment. This is the practice of automatically launching the project to end-users via, for example, a website.
+**CD = Continuous Deployment.** This is the practice of automatically launching the project to end-users via, for example, a website.
 
 ## Continous Integration with GitHub Actions 
 
