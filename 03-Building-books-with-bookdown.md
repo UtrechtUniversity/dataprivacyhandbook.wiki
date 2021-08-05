@@ -4,19 +4,19 @@ The `bookdown` package is built on top of [R Markdown](http://rmarkdown.rstudio.
 
 The Handbook is an example of how you can produce a 'book' from a series of R Markdown documents meant to be read in a linear sequence.
 
+## Usage
+
+Thanks to our CI/CD workflow (outlined in the next Wiki page), you don't necessarily have to build the book locally on RStudio. You can do it for your own convenience of course, for example, if you want to preview your edits as you go. The following section outlines the initial setup, so current and future maintainers know how the book was tailored to our needs.  
+
 ## Installation
 
 You can install the package from CRAN as follows:
 
 `install.packages("bookdown")`
 
-## Usage
-
-Thanks to our CI/CD workflow (outlined in the next Wiki page), you don't necessarily have to build the book locally on RStudio. You can do it for your own convenience of course, for example, if you want to preview your edits as you go. The following section outlines the initial setup, so current and future maintainers know how the book was tailored to our needs.  
-
 ## Initial Setup
 
-1. First of all, you want to load the package using the following command:
+1. First of all, the package was loaded using the following command:
 
 `library(bookdown)`
 
