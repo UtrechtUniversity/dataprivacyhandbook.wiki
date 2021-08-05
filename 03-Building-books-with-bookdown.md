@@ -46,7 +46,7 @@ You can install the package from CRAN as follows:
 
 7. The book was then rendered using the following command:
 
-`bookdown::render_book("index.Rmd", "bookdown::gitbook")`
+`bookdown::render_book("index.Rmd", "bookdown::gitbook")` 
 
 ## References
 
