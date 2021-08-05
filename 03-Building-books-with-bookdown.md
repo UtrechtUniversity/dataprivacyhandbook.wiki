@@ -48,3 +48,8 @@ You can install the package from CRAN as follows:
 
 `bookdown::render_book("index.Rmd", "bookdown::gitbook")`
 
+## References
+
+1. [bookdown: Authoring Books and Technical Documents with R Markdown](https://bookdown.org/yihui/bookdown/)
+2. https://github.com/rstudio/bookdown
+3. https://bookdown.org/
