@@ -12,7 +12,25 @@ The latest versions of R Studio should have R Markdown pre-installed, but you ca
 
 For guidance on how to get started with and use R Markdown effectively, see the [documentation](https://rmarkdown.rstudio.com/index.html).  
 
+In short, the workflow is as follows:
+
+1. First of all, you want to load the `rmarkdown` package with the following command:
+
+`library(rmarkdown)`
+
+2. Edit your .Rmd file
+
+3. Click the _Knit_ button in RStudio to render the file and preview the output. 
+
 ## Markdown
 
-Markdown is a markup language to format text. You can check out this [cheatsheet](https://rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) to familiarize yourself with the formatting, it's pretty straightforward!
+Markdown is a markup language to format text. You can check out the following links to familiarize yourself with the formatting, it's pretty straightforward!
+
+- The R Markdown [cheatsheet](https://rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) 
+- GitHub's [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) Guide.
+
+## References
+
+1. [R Markdown from RStudio](https://rmarkdown.rstudio.com/index.html)
+
 
