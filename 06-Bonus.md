@@ -1,5 +1,7 @@
 # Resources
 
+The following resources were used to construct the project components. 
+
 ## README
 
 - [Make A README](https://www.makeareadme.com/)
@@ -21,6 +23,9 @@
 ## CONTRIBUTING
 
 ## Issue & Pull Request Templates
+
+- [Turing way issue and PR templates](https://github.com/alan-turing-institute/the-turing-way/tree/master/.github)
+- [GitHub video to create GitHub issue forms](https://www.youtube.com/watch?v=qQE1BUkf2-s)
 
 ## CHANGELOG
 
