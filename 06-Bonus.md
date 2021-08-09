@@ -22,6 +22,10 @@ The following resources were used to construct the project components.
 
 ## CONTRIBUTING
 
+- https://docs.github.com/en/get-started/quickstart/communicating-on-github#github-discussions-example
+- https://docs.github.com/en/get-started/quickstart/communicating-on-github#pull-request-example
+- https://docs.github.com/en/get-started/quickstart/communicating-on-github#issue-example
+
 ## Issue & Pull Request Templates
 
 - [Turing way issue and PR templates](https://github.com/alan-turing-institute/the-turing-way/tree/master/.github)
