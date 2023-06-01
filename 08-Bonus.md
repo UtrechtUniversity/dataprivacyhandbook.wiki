@@ -31,11 +31,13 @@ The following resources were used to construct the project components.
 - [Turing way issue and PR templates](https://github.com/alan-turing-institute/the-turing-way/tree/master/.github)
 - [GitHub video to create GitHub issue forms](https://www.youtube.com/watch?v=qQE1BUkf2-s)
 
-## CHANGELOG
-
-- [Keep A Changelog](https://keepachangelog.com/)
-
 ## Markdown
 
 - GitHub's [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) Guide.
 - [R Markdown Cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
+
+## Bookdown and R markdown documentation
+
+- [Bookdown documentation](https://bookdown.org/yihui/bookdown/)
+- [R markdown documentation](https://bookdown.org/yihui/rmarkdown/)
+- [R markdown cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
