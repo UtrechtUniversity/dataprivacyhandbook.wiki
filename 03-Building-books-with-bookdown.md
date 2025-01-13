@@ -12,41 +12,18 @@ The following section outlines the initial setup, so current and future maintain
 
 ## Installation
 
-You can install the package from CRAN as follows:
+You can install the package from CRAN by running the following R code in the RStudio console:
 
 `install.packages("bookdown")`
 
 ## Initial Setup
 
-1. First of all, the package was loaded using the following command:
+When you start using the Data Privacy Handbook locally, you can follow the following steps:
 
-`library(bookdown)`
-
-2. For the Handbook, the first step was to create a skeleton project using the following command:
-
-`bookdown:::bookdown_skeleton(getwd())`
-
-3. The above command does not generate a R Project (.Rproj) file. This was created manually by going to _File_ -> _New Project..._ -> _Existing Directory_ -> `dataprivacyhandbook.Rproj`
-
-4. R Markdown (.Rmd) files were added per chapter. 
-
-5. Specifications in the `_bookdown.yml` page were edited as follows:
-
-- `book_filename:` was specified as `"dataprivacyhandbook"`
-- `output_dir:` was added and set to `"docs"` (instead of the default `"_book"` directory)
-- `chapter_name:` was set to `""` 
-
-6. Specifications in the `_output.yml` page were edited as follows:
-
-- `number_sections:` was added and set to `false`
-- `split_by:` was added and set to `section`
-- `collapse:` was added under `toc` and set to `section`
-- `before:` was set to `<li><a href="./">Data Privacy Handbook</a></li>`      
-- `after:` was set to `<li><a href="https://github.com/UtrechtUniversity/dataprivacyhandbook" target="blank">Visit the GitHub repository</a></li>`
-
-7. The book was then rendered using the following command:
-
-`bookdown::render_book("index.Rmd", "bookdown::gitbook")` 
+1. Open the dataprivacyhandbook.RProj file, either by clicking on the file in the file viewer, or by opening it via RStudio (File > Open project). 
+2. Edit files where needed (see section on file structure)
+3. Click Render in the top right Build window. Alternatively, you can render the book by running `bookdown::render_book("index.Rmd")` in the RStudio console.
+4. A preview of the book will open automatically (in RStudio itself, or in your browser, depending on your settings). If not, you can click on one of the created html files to see your edits locally.
 
 ## References
 
