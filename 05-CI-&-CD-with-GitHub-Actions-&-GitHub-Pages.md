@@ -16,26 +16,14 @@ This means the Handbook can 'live' on GitHub instead of someone's local computer
 
 ## The Workflow
 
-The following guide provided the basis for setting up our CI/CD workflow: https://medium.com/@delucmat/how-to-publish-bookdown-projects-with-github-actions-on-github-pages-6e6aecc7331e 
+The current workflow is located in  _dataprivacyhandbook_ -> _.github_ -> _workflows_ -> [publish.yml](https://github.com/UtrechtUniversity/dataprivacyhandbook/blob/main/.github/workflows/publish.yml). In addition, in the repository settings on GitHub, the publish.yml has been set as the source of the GitHub Pages website.
 
-The workflow is contained within the `deploy_bookdown.yml` file which can found in _dataprivacyhandbook_ -> _.github_ -> _workflows_ [(link)](https://github.com/UtrechtUniversity/dataprivacyhandbook/blob/main/.github/workflows/deploy_bookdown.yml) 
+The workflow:
 
-## Usage
-
-- Steps from _III Create a GitHub Action workflow_ were followed because the Handbook was already on GitHub.
-
-- The GH_PAT & EMAIL GitHub secrets were set up by Neha Moopen, and therefore linked to her GitHub account. 
-
-- The default branch on the Handbook repository is `main` not `master`. This was adjusted in the `deploy_bookdown.yml` workflow.
-
-- The output directory was changed to `docs` instead of `_book` in the initial `bookdown` setup. This was also adjusted in the `deploy_bookdown.yml` workflow where the artifact's `name`, `path`, and `BUILD_DIR` have to be specified.
-
-- The guide utilizes a GitHub Action workflow called [GitHub Pages Deploy](https://github.com/marketplace/actions/gh-pages-deploy), **but the version/release is outdated**. 
-
-The guide shows:
-`uses: Cecilapp/GitHub-Pages-deploy@master`
-
-Whereas we have updated to:
-`uses: Cecilapp/GitHub-Pages-deploy@v2`
+- Is triggered when a change has been made to any of the files in the `book` folder of the GitHub repository
+- Installs the necessary dependencies, such as R, several R packages and LaTeX dependencies to be able to create the PDF output of the bookdown book
+- Renders the bookdown book
+- Uploads the rendering as an artifact
+- Deploys the rendering on GitHub pages
 
  
